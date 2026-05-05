@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Random Quote Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="top-bar">
+      <div>
+        <p class="eyebrow">Daily inspiration</p>
+        <h1>Random Quote Generator</h1>
+      </div>
+      <div class="controls-row">
+        <label for="category">Category</label>
+        <select id="category">
+          <option value="">Any</option>
+          <option value="inspirational">Inspirational</option>
+          <option value="life">Life</option>
+          <option value="wisdom">Wisdom</option>
+          <option value="love">Love</option>
+          <option value="humor">Humor</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="quote-card" id="quote-card">
+      <div class="quote-content" id="quote-content">
+        <p class="quote-text" id="quote-text">Loading your first quote...</p>
+        <p class="quote-author" id="quote-author"></p>
+      </div>
+
+      <div class="quote-actions">
+        <button id="new-quote" class="primary-btn">New quote</button>
+        <button id="copy-quote" class="secondary-btn">Copy</button>
+        <button id="tweet-quote" class="secondary-btn">Tweet</button>
+        <button id="favorite-quote" class="secondary-btn">Favorite</button>
+      </div>
+
+      <div class="status-row">
+        <p class="status-message" id="status-message"></p>
+      </div>
+    </section>
+
+    <section class="favorites-panel">
+      <div class="favorites-header">
+        <h2>Favorites</h2>
+        <button id="clear-favorites" class="link-btn">Clear</button>
+      </div>
+      <ul id="favorite-list" class="favorite-list">
+        <li class="empty-state">No favorites yet. Save quotes to revisit them.</li>
+      </ul>
+    </section>
+  </main>
+
+  <div class="spinner-overlay hidden" id="spinner-overlay">
+    <div class="spinner"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
